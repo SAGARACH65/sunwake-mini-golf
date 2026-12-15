@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#092f3b;--sea:#006b69;--sun:#ffc44e;--paper:#fffaf0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+a{color:var(--sea);text-underline-offset:.2em}a:hover{text-decoration-thickness:3px}
+nav,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:21px 6vw;font-size:.93rem}
+nav a,footer a{font-weight:700;text-decoration:none}nav a:first-child{display:flex;align-items:center;gap:10px;color:var(--ink);margin-right:auto}
+nav img{width:42px;border-radius:12px}
+header{padding:clamp(32px,6vw,96px) 6vw;background:var(--ink);color:white;display:grid;gap:5vw;grid-template-columns:1fr 1fr;align-items:center}
+header img{width:100%;border-radius:20px;box-shadow:0 10px 0 #0b4855}
+h1,h2,h3{line-height:1.05;text-wrap:balance}h1,h2{font-family:Georgia,serif;letter-spacing:-.035em;font-weight:500}
+h1{font-size:clamp(45px,6.8vw,98px);margin:.17em 0 .32em}h2{font-size:clamp(32px,4vw,56px);margin:0 0 .6em}
+header p{max-width:45ch;margin-bottom:1.45em}
+.tag{letter-spacing:.15em;text-transform:uppercase;font-weight:750;font-size:.79rem;color:var(--sun)}
+.action{display:inline-block;border-radius:50px;padding:12px 24px;background:var(--sun);color:var(--ink);text-decoration:none;font-weight:750}
+main{width:min(88vw,1100px);margin:64px auto 84px}
+section{margin-top:64px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw}
+article img{width:100%;border-radius:14px}
+article h3{margin:16px 0 0;font-size:1.24rem}
+article p{margin-top:.5em}
+details{border-top:1px solid #acc9c4;padding:16px 0}summary{font-weight:bold;cursor:pointer}details p{max-width:68ch}
+.policy{max-width:740px}.policy h1{font-size:clamp(40px,6vw,74px)}.policy h2{font-size:32px;margin:1.4em 0 .4em}
+small{font-weight:bold;color:var(--sea)}
+footer{border-top:1px solid #acc9c4}
+@media(max-width:780px){header,.grid{grid-template-columns:1fr}header img{grid-row:1}.grid{gap:1.5em}nav a:first-child{width:100%}section{margin-top:38px}main{margin-top:38px}}
